@@ -1,0 +1,425 @@
+{
+  "490463": {
+    "id": "2e126f49-19e6-45ea-9064-a03b55f78810",
+    "code": "490463",
+    "createdAt": "2026-02-28T14:26:41.936Z",
+    "participants": [],
+    "messages": [
+      {
+        "id": "eb284429-0652-4724-ae8c-c423c4b46e70",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room 490463! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:26:41.936Z"
+      }
+    ]
+  },
+  "Y9YW4Z": {
+    "id": "9e72d5c1-3ac5-4e00-bbcf-7a39ef5e8fb1",
+    "code": "Y9YW4Z",
+    "createdAt": "2026-02-28T13:55:35.423Z",
+    "participants": [
+      "TestDev",
+      "TestDevCollabUser",
+      "JetskiDev"
+    ],
+    "messages": [
+      {
+        "id": "2a77ed39-05bd-4d7b-be39-22412fcb7fe0",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room Y9YW4Z! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T13:55:35.424Z"
+      },
+      {
+        "id": "e1c59c8f-2149-4aff-86b8-00744ef0b186",
+        "type": "system",
+        "content": "TestDev joined the room",
+        "timestamp": "2026-02-28T13:57:43.265Z"
+      },
+      {
+        "id": "039ab77b-1683-4a0e-ba1a-cf79faf1bb25",
+        "type": "user",
+        "content": "Hello AI, what can you do?",
+        "timestamp": "2026-02-28T13:57:52.842Z",
+        "sender": "You"
+      },
+      {
+        "id": "005c01d4-9be5-4a68-b43f-9cb8057c5972",
+        "type": "ai",
+        "content": "**AI Assistant Unavailable**\n\nOllama is not currently running. Please start Ollama to enable AI assistance:\n```bash\nollama serve\n```\n\nIn the meantime, I can still help you organize your thoughts and collaborate with your team!",
+        "timestamp": "2026-02-28T13:57:53.173Z"
+      },
+      {
+        "id": "8e1064b1-2ef9-4e98-9614-9e925c4c4e67",
+        "type": "system",
+        "content": "TestDevCollabUser joined the room",
+        "timestamp": "2026-02-28T13:58:58.178Z"
+      },
+      {
+        "id": "65d0378c-ffff-428d-bc4a-05f5ffc2c6a8",
+        "type": "system",
+        "content": "JetskiDev joined the room",
+        "timestamp": "2026-02-28T14:05:05.413Z"
+      },
+      {
+        "id": "52af855c-d6cb-4ed3-a296-ede51d7f256b",
+        "type": "user",
+        "content": "Is there any AI here?",
+        "timestamp": "2026-02-28T14:05:31.235Z",
+        "sender": "You"
+      }
+    ]
+  },
+  "GXXWCD": {
+    "id": "3b1fcf08-708e-4a87-9f09-6811742b86b7",
+    "code": "GXXWCD",
+    "createdAt": "2026-02-28T14:01:51.715Z",
+    "participants": [],
+    "messages": [
+      {
+        "id": "20adc956-563d-4c7c-a361-0cd2c73654c9",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room GXXWCD! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:01:51.715Z"
+      },
+      {
+        "id": "c3c12e6a-4806-4f0e-8dd1-9e0c6b10facf",
+        "type": "user",
+        "content": "hi",
+        "timestamp": "2026-02-28T14:01:56.259Z",
+        "sender": "You"
+      },
+      {
+        "id": "cada84cc-7afe-4129-961a-5d08f9b2cb98",
+        "type": "ai",
+        "content": "**AI Assistant Unavailable**\n\nOllama is not currently running. Please start Ollama to enable AI assistance:\n```bash\nollama serve\n```\n\nIn the meantime, I can still help you organize your thoughts and collaborate with your team!",
+        "timestamp": "2026-02-28T14:01:56.266Z"
+      }
+    ]
+  },
+  "4NK0XY": {
+    "id": "e87a003e-6452-4f9b-b0d7-a4afc6141e28",
+    "code": "4NK0XY",
+    "createdAt": "2026-02-28T14:07:35.781Z",
+    "participants": [],
+    "messages": [
+      {
+        "id": "7b9240b5-018e-44ba-ac8d-5f26b958df82",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room 4NK0XY! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:07:35.781Z"
+      },
+      {
+        "id": "dd9fb423-e26d-4d7d-9277-31d73cdeede3",
+        "type": "user",
+        "content": "hey",
+        "timestamp": "2026-02-28T14:07:40.583Z",
+        "sender": "You"
+      },
+      {
+        "id": "ffa54d20-834f-4716-958a-ff4451bcd708",
+        "type": "user",
+        "content": "what ya giuys up to",
+        "timestamp": "2026-02-28T14:07:46.634Z",
+        "sender": "You"
+      }
+    ]
+  },
+  "PNNX73": {
+    "id": "233a53fd-8a41-4dc2-b5cb-7bc626a07f69",
+    "code": "PNNX73",
+    "createdAt": "2026-02-28T14:15:01.019Z",
+    "participants": [],
+    "messages": [
+      {
+        "id": "28b492b5-51ac-4138-8fc1-68760b2c9254",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room PNNX73! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:15:01.019Z"
+      }
+    ]
+  },
+  "6XRBCC": {
+    "id": "5486adda-ea1f-460b-ab14-4e3db4c217a4",
+    "code": "6XRBCC",
+    "createdAt": "2026-02-28T14:21:47.757Z",
+    "participants": [],
+    "messages": [
+      {
+        "id": "9229e207-2952-434f-8c0b-15d8977e6c12",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room 6XRBCC! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:21:47.757Z"
+      }
+    ]
+  },
+  "ZO7SSW": {
+    "id": "c882b9bb-fc3a-4f28-945d-760375a0bf30",
+    "code": "ZO7SSW",
+    "createdAt": "2026-02-28T14:23:30.880Z",
+    "participants": [],
+    "messages": [
+      {
+        "id": "5c9d46d4-44aa-45a7-acf9-d32919dee08c",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room ZO7SSW! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:23:30.880Z"
+      }
+    ]
+  },
+  "AYHV9H": {
+    "id": "4b8a33e6-409b-4df5-b298-bc2422d158e4",
+    "code": "AYHV9H",
+    "createdAt": "2026-02-28T14:25:01.193Z",
+    "participants": [],
+    "messages": [
+      {
+        "id": "a692f158-fe6b-4323-98e5-80c4a1a64a0d",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room AYHV9H! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:25:01.193Z"
+      }
+    ]
+  },
+  "F6BF7Z": {
+    "id": "504e0dda-8401-4357-bd0d-383c85609c98",
+    "code": "F6BF7Z",
+    "createdAt": "2026-02-28T14:30:42.793Z",
+    "participants": [],
+    "messages": [
+      {
+        "id": "a2ad6f98-0cd9-4bd4-a179-54432aa84a70",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room F6BF7Z! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:30:42.793Z"
+      }
+    ]
+  },
+  "JKHFRP": {
+    "id": "b9537eab-ef55-4790-a60a-e474d4949905",
+    "code": "JKHFRP",
+    "createdAt": "2026-02-28T14:36:37.979Z",
+    "participants": [
+      "Boobies",
+      "Dhriti"
+    ],
+    "messages": [
+      {
+        "id": "355a6f52-2da5-46a7-a602-601aa69df8e6",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room JKHFRP! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:36:37.979Z"
+      },
+      {
+        "id": "9255867f-ee50-4e15-8817-77017e643b95",
+        "type": "user",
+        "content": "HI",
+        "timestamp": "2026-02-28T14:39:17.699Z",
+        "sender": "You"
+      },
+      {
+        "id": "e2403080-a282-4c2b-8308-a2c78d9624f6",
+        "type": "user",
+        "content": "hi",
+        "timestamp": "2026-02-28T14:39:33.511Z",
+        "sender": "You"
+      },
+      {
+        "id": "6107a719-68d0-4806-bf76-faf8f88acb1d",
+        "type": "system",
+        "content": "Boobies joined the room",
+        "timestamp": "2026-02-28T14:40:09.094Z"
+      },
+      {
+        "id": "5bc9de7e-4725-471a-b81f-d3efeef31498",
+        "type": "user",
+        "content": "hi",
+        "timestamp": "2026-02-28T14:40:15.143Z",
+        "sender": "You"
+      },
+      {
+        "id": "b7c98636-d0d8-48d2-a7f5-80919cf2503f",
+        "type": "user",
+        "content": "HI BITCH",
+        "timestamp": "2026-02-28T14:40:19.080Z",
+        "sender": "You"
+      },
+      {
+        "id": "d1b0f85d-44db-4964-80ce-87507e3df089",
+        "type": "system",
+        "content": "Dhriti joined the room",
+        "timestamp": "2026-02-28T14:41:10.424Z"
+      },
+      {
+        "id": "49f53b02-556a-49a2-8068-1a549148cb0c",
+        "type": "user",
+        "content": "hi",
+        "timestamp": "2026-02-28T14:44:56.528Z",
+        "sender": "Boobies"
+      },
+      {
+        "id": "1863d19e-0b1c-48b1-962f-2e0f309f9f79",
+        "type": "user",
+        "content": "hi",
+        "timestamp": "2026-02-28T14:45:15.024Z",
+        "sender": "Dhriti"
+      }
+    ]
+  },
+  "5MICHK": {
+    "id": "cb4f569b-fd2f-46f9-bc48-c1ad5eb3c0b7",
+    "code": "5MICHK",
+    "createdAt": "2026-02-28T14:44:56.433Z",
+    "participants": [
+      "TestUser1",
+      "TestUser2"
+    ],
+    "messages": [
+      {
+        "id": "6b50b63f-d2f7-4301-a0eb-b76a85018dd3",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room 5MICHK! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:44:56.433Z"
+      },
+      {
+        "id": "a9678790-7ca4-48d3-b4a5-401cec076981",
+        "type": "system",
+        "content": "TestUser1 joined the room",
+        "timestamp": "2026-02-28T14:46:21.051Z"
+      },
+      {
+        "id": "d340bc1c-4585-43a5-8881-877574981024",
+        "type": "user",
+        "content": "Hello from User 1",
+        "timestamp": "2026-02-28T14:46:37.762Z",
+        "sender": "TestUser1"
+      },
+      {
+        "id": "9431df07-9549-4d2b-a1af-cbcfad0d4952",
+        "type": "system",
+        "content": "TestUser2 joined the room",
+        "timestamp": "2026-02-28T14:48:10.755Z"
+      },
+      {
+        "id": "4dfe7c94-6be3-43e3-910c-e52177b18bff",
+        "type": "user",
+        "content": "Hi TestUser1, this is User 2",
+        "timestamp": "2026-02-28T14:48:27.097Z",
+        "sender": "TestUser2"
+      }
+    ]
+  },
+  "ZYMS1I": {
+    "id": "e2b80307-4a43-4266-976b-60b42c447b97",
+    "code": "ZYMS1I",
+    "createdAt": "2026-02-28T14:50:24.082Z",
+    "participants": [
+      "Rahil"
+    ],
+    "messages": [
+      {
+        "id": "767e2cdd-6bce-4010-8ac2-8d9220e97910",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room ZYMS1I! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:50:24.082Z"
+      },
+      {
+        "id": "8cf68682-624f-432a-aa89-6aa8f651eb98",
+        "type": "system",
+        "content": "Rahil joined the room",
+        "timestamp": "2026-02-28T14:51:09.583Z"
+      },
+      {
+        "id": "a4f2396b-bfb1-4d2d-a9f4-d4ae827d5d4c",
+        "type": "user",
+        "content": "hey there. lets discuss on the code. what say ?",
+        "timestamp": "2026-02-28T14:51:22.578Z",
+        "sender": "Dhriti"
+      },
+      {
+        "id": "38a56bd7-c19a-44b4-beee-33e0bc2d04ff",
+        "type": "user",
+        "content": "yes yes lets do",
+        "timestamp": "2026-02-28T14:51:51.791Z",
+        "sender": "Rahil"
+      },
+      {
+        "id": "ad5a95f4-41dc-4533-ae97-85e2c1737952",
+        "type": "user",
+        "content": "sure. so what suggestions do you have ?",
+        "timestamp": "2026-02-28T14:52:55.123Z",
+        "sender": "Dhriti"
+      },
+      {
+        "id": "9fc5bfe0-5919-4a60-9be4-6f501f79c00d",
+        "type": "user",
+        "content": "lets work on moodflix",
+        "timestamp": "2026-02-28T14:53:06.149Z",
+        "sender": "Rahil"
+      },
+      {
+        "id": "39ea97d4-c396-4ee8-a8bb-45733c4c9fc5",
+        "type": "user",
+        "content": "yayyyy",
+        "timestamp": "2026-02-28T14:53:15.791Z",
+        "sender": "Dhriti"
+      }
+    ]
+  },
+  "BTH11Z": {
+    "id": "102d7b8d-494a-4e61-939e-c9372247a70d",
+    "code": "BTH11Z",
+    "createdAt": "2026-02-28T14:56:32.416Z",
+    "participants": [
+      "Rahil"
+    ],
+    "messages": [
+      {
+        "id": "86e5b878-f080-4c9c-92d4-e9db92913972",
+        "type": "system",
+        "content": "Welcome to Brainstorm Room BTH11Z! This is your collaborative space for AI-powered project planning and API discovery.",
+        "timestamp": "2026-02-28T14:56:32.416Z"
+      },
+      {
+        "id": "d511808c-5810-4ff2-b6e9-22f01e8bad80",
+        "type": "system",
+        "content": "Rahil joined the room",
+        "timestamp": "2026-02-28T14:56:41.316Z"
+      },
+      {
+        "id": "c6ed4a2c-c75a-4222-ba06-2e412fe7fc11",
+        "type": "user",
+        "content": "HI",
+        "timestamp": "2026-02-28T14:56:44.640Z",
+        "sender": "Dhriti"
+      },
+      {
+        "id": "4cb113ac-e9b8-41c0-8ff1-3e7037f06c20",
+        "type": "user",
+        "content": "hii",
+        "timestamp": "2026-02-28T14:56:47.803Z",
+        "sender": "Rahil"
+      },
+      {
+        "id": "b555497c-243d-4d04-91b3-943404357029",
+        "type": "user",
+        "content": "whats up ?",
+        "timestamp": "2026-02-28T14:56:53.094Z",
+        "sender": "Dhriti"
+      },
+      {
+        "id": "05badad6-56d1-4f59-a7ae-2d879794f1fb",
+        "type": "user",
+        "content": "great ",
+        "timestamp": "2026-02-28T14:56:58.129Z",
+        "sender": "Rahil"
+      },
+      {
+        "id": "019396fd-ffd9-49e9-9fd9-1691bdd09d1a",
+        "type": "user",
+        "content": "awsome !",
+        "timestamp": "2026-02-28T14:57:10.434Z",
+        "sender": "Dhriti"
+      }
+    ]
+  }
+}
